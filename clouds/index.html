@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blomz Fashion — Grand Opening Invitation (Clouds)</title>
+<style>
+@font-face{font-family:'Bodoni Moda Text';src:url('../fonts/400-latin.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'Bodoni Moda Text';src:url('../fonts/400-italic-latin.woff2') format('woff2');font-weight:400;font-style:italic}
+@font-face{font-family:'Bodoni Moda Text';src:url('../fonts/500-latin.woff2') format('woff2');font-weight:500}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#EEF1FB;color:#2E3A5C;font-family:Georgia,'Times New Roman',serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:480px;margin:0 auto;padding:0 20px 64px}
+.eyebrow{letter-spacing:.32em;font-size:11px;text-transform:uppercase;text-align:center;opacity:.75;font-family:Arial,sans-serif}
+h1,h2{font-family:'Bodoni Moda Text',Georgia,serif;font-weight:500;text-align:center}
+h1{font-size:44px;line-height:1.08;margin:14px 0 6px}
+h1 em{font-style:italic;color:#7C8FD4}
+h2{font-size:30px;margin:0 0 14px}
+section{padding:44px 0 8px}
+p{text-align:center;line-height:1.65;font-size:16px}
+.small{font-size:13px;opacity:.75;text-align:center;line-height:1.6}
+/* envelope gate */
+#gate{position:fixed;inset:0;background:#DCE4F7;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;cursor:pointer;transition:opacity .8s, visibility .8s;padding:24px}
+#gate.open{opacity:0;visibility:hidden}
+.envelope{width:min(340px,84vw);aspect-ratio:1.45;background:#fffdf8;border:1px solid #7C8FD4;position:relative;box-shadow:0 24px 60px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center}
+.envelope:before{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 49.6%,#7C8FD4 50%,transparent 50.4%),linear-gradient(-115deg,transparent 49.6%,#7C8FD4 50%,transparent 50.4%);opacity:.35}
+.seal{width:74px;height:74px;border-radius:50%;background:#7C8FD4;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Bodoni Moda Text',serif;font-size:26px;box-shadow:0 8px 22px rgba(0,0,0,.25);z-index:2}
+#gate .tap{letter-spacing:.28em;font-size:11px;text-transform:uppercase;font-family:Arial,sans-serif;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+/* hero */
+.hero{padding-top:34px}
+.phone{border-radius:28px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.22);border:1px solid rgba(0,0,0,.08)}
+.phone video{width:100%;display:block;aspect-ratio:9/16;object-fit:cover;background:#DCE4F7}
+.date-line{text-align:center;font-size:18px;margin-top:8px}
+.rule{width:64px;height:1px;background:#7C8FD4;margin:26px auto 0}
+/* countdown */
+.cd{display:flex;gap:10px;justify-content:center;margin-top:18px}
+.cd div{background:#fffdf8;border:1px solid #DCE4F7;border-radius:14px;min-width:70px;padding:12px 6px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.cd b{font-family:'Bodoni Moda Text',serif;font-size:26px;display:block;font-weight:500}
+.cd span{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-family:Arial,sans-serif;opacity:.65}
+/* cards */
+.card{background:#fffdf8;border:1px solid #DCE4F7;border-radius:20px;padding:26px 22px;box-shadow:0 10px 30px rgba(0,0,0,.06);margin-top:18px}
+.card p{font-size:15px}
+.btn{display:block;text-align:center;background:#2E3A5C;color:#fff;text-decoration:none;padding:15px 18px;border-radius:999px;letter-spacing:.18em;font-size:12px;text-transform:uppercase;font-family:Arial,sans-serif;margin-top:14px}
+.btn.alt{background:transparent;color:#2E3A5C;border:1px solid #7C8FD4}
+.tl{list-style:none;margin-top:8px}
+.tl li{display:flex;gap:16px;padding:13px 2px;border-bottom:1px dashed #DCE4F7;align-items:baseline}
+.tl li:last-child{border-bottom:none}
+.tl b{font-family:'Bodoni Moda Text',serif;font-weight:500;white-space:nowrap;min-width:74px}
+.tl span{line-height:1.5;font-size:15px}
+details{background:#fffdf8;border:1px solid #DCE4F7;border-radius:14px;padding:16px 18px;margin-top:10px}
+summary{cursor:pointer;font-family:'Bodoni Moda Text',serif;font-size:17px}
+details p{text-align:left;font-size:14.5px;margin-top:8px}
+form{display:grid;gap:12px;margin-top:16px}
+input,select,textarea{width:100%;padding:14px;border:1px solid #DCE4F7;border-radius:12px;font:inherit;font-size:15px;background:#fff;color:#2E3A5C}
+button{border:none;cursor:pointer}
+footer{padding:40px 0 0;text-align:center}
+.tag{display:inline-block;background:#DCE4F7;border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-family:Arial,sans-serif;margin:4px 3px}
+</style></head>
+<body>
+<div id="gate" onclick="document.getElementById('gate').classList.add('open');document.getElementById('hv').play().catch(()=>{})">
+  <p class="eyebrow">You are invited</p>
+  <div class="envelope"><div class="seal">B</div></div>
+  <p style="font-family:'Bodoni Moda Text',serif;font-size:22px">Blomz Fashion</p>
+  <p class="tap">Tap to open</p>
+</div>
+<div class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Grand Opening · Clouds invitation</p>
+    <h1>Blomz <em>Fashion</em></h1>
+    <p style="font-style:italic;font-size:19px">Elegant Indian wear — suits, lehengas &amp; accessories</p>
+    <div style="height:22px"></div>
+    <div class="phone"><video id="hv" poster="assets/preview.png" src="assets/preview.mp4" loop muted playsinline autoplay></video></div>
+    <div class="rule"></div>
+    <p class="date-line" style="margin-top:22px">Saturday, 19 December 2026<br>5:00 PM – 7:00 PM</p>
+    <div class="cd" id="cd">
+      <div><b id="d">–</b><span>Days</span></div><div><b id="h">–</b><span>Hours</span></div><div><b id="m">–</b><span>Mins</span></div><div><b id="s">–</b><span>Secs</span></div>
+    </div>
+  </section>
+  <section>
+    <h2>The Venue</h2>
+    <div class="card">
+      <p><b>Blomz Fashion</b><br>147A Selegie Road, #02-147A<br>Singapore 188313</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=147A+Selegie+Road+Singapore+188313" target="_blank" rel="noopener">Get Directions</a>
+      <a class="btn alt" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Blomz+Fashion+Grand+Opening&dates=20261219T090000Z/20261219T110000Z&details=Grand+opening+of+Blomz+Fashion.+Food+and+refreshments+served.&location=147A+Selegie+Road+%2302-147A+Singapore+188313" target="_blank" rel="noopener">Add to Calendar</a>
+    </div>
+  </section>
+  <section>
+    <h2>Opening Day</h2>
+    <div class="card"><ul class="tl">
+      <li><b>5:00 PM</b><span>Doors open — welcome to the new boutique</span></li>
+      <li><b>5:30 PM</b><span>Grand opening moment with our first guests</span></li>
+      <li><b>6:00 PM</b><span>Browse the collections — suits, lehengas, shararas, kurtis &amp; accessories, with food &amp; refreshments served</span></li>
+      <li><b>7:00 PM</b><span>Evening close — thank you for celebrating with us</span></li>
+    </ul></div>
+  </section>
+  <section>
+    <h2>Good to Know</h2>
+    <details><summary>Can I bring guests?</summary><p>Yes — please include your guest count in your RSVP so we can plan catering.</p></details>
+    <details><summary>Is food served?</summary><p>Yes, food &amp; refreshments are served during the opening, 5:00–7:00 PM.</p></details>
+    <details><summary>When should I RSVP by?</summary><p>Please RSVP by 10 December 2026 on WhatsApp.</p></details>
+    <details><summary>Where is it?</summary><p>147A Selegie Road, #02-147A, Singapore 188313.</p></details>
+  </section>
+  <section>
+    <h2>RSVP</h2>
+    <p class="small">By 10 December 2026 — replies go to Blomz Fashion on WhatsApp</p>
+    <form id="rsvp">
+      <input required id="nm" placeholder="Your name">
+      <select id="at"><option value="Joyfully accepts">Joyfully accepts</option><option value="Regretfully declines">Regretfully declines</option></select>
+      <select id="gc"><option>1 guest</option><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select>
+      <textarea id="msg" rows="3" placeholder="Message (optional)"></textarea>
+      <button class="btn" type="submit" style="width:100%">Send RSVP on WhatsApp</button>
+    </form>
+  </section>
+  <footer>
+    <span class="tag">#blomzfashion</span><span class="tag">#grandopening</span><span class="tag">#youareinvited</span>
+    <p class="small" style="margin-top:16px">@blomzfashion · Invitation design: Clouds, by Invite Atelier (mirrored assets)</p>
+  </footer>
+</div>
+<script>
+const T=new Date('2026-12-19T17:00:00+08:00').getTime();
+function tick(){let d=T-Date.now(); if(d<0)d=0; const dd=Math.floor(d/864e5),hh=Math.floor(d/36e5)%24,mm=Math.floor(d/6e4)%60,ss=Math.floor(d/1e3)%60;
+document.getElementById('d').textContent=dd;document.getElementById('h').textContent=hh;document.getElementById('m').textContent=mm;document.getElementById('s').textContent=ss;}
+tick(); setInterval(tick,1000);
+document.getElementById('rsvp').addEventListener('submit',e=>{e.preventDefault();
+const t='Hello Blomz Fashion, I am '+document.getElementById('nm').value+'. RSVP for the Grand Opening (Sat 19 Dec 2026, 5–7 PM): '+document.getElementById('at').value+', '+document.getElementById('gc').value+'. '+document.getElementById('msg').value;
+window.open('https://wa.me/6593686357?text='+encodeURIComponent(t),'_blank');});
+</script>
+</body></html>
